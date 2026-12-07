@@ -20,10 +20,10 @@ Rendered in Blender (Cycles) from the STEP files in this folder.
 
 | | |
 |:-:|:-:|
-| <img src="Images/IMG_0617.JPEG" width="420"><br>Printed case, front | <img src="Images/IMG_0616.JPEG" width="420"><br>Side view with the handle opening |
-| <img src="Images/IMG_0620.JPEG" width="420"><br>Back: ports of the Raspberry Pi 5, HDMI socket, power cable through the notch in the back plate | <img src="Images/IMG_0621.JPEG" width="315"><br>Lid from above |
-| <img src="Images/IMG_0622.JPEG" width="315"><br>Lid removed: the Raspberry Pi 5 on its holder, HDMI ribbon cable | <img src="Images/IMG_0623.JPEG" width="420"><br>Underside of the lid with its rear latch |
-| <img src="Images/IMG_0317.JPEG" width="420"><br>Early test fit (November 2026): base, Raspberry Pi 5 and back plate | |
+| <img src="Images/IMG_0573.JPEG" width="420"><br>Next to the original SGI O2 | <img src="Images/IMG_0617.JPEG" width="420"><br>Printed case, front |
+| <img src="Images/IMG_0616.JPEG" width="420"><br>Side view with the handle opening | <img src="Images/IMG_0620.JPEG" width="420"><br>Back: ports of the Raspberry Pi 5, HDMI socket, power cable through the notch in the back plate |
+| <img src="Images/IMG_0621.JPEG" width="315"><br>Lid from above | <img src="Images/IMG_0622.JPEG" width="315"><br>Lid removed: the Raspberry Pi 5 on its holder, HDMI ribbon cable |
+| <img src="Images/IMG_0623.JPEG" width="420"><br>Underside of the lid with its rear latch | <img src="Images/IMG_0317.JPEG" width="420"><br>Early test fit (November 2026): base, Raspberry Pi 5 and back plate |
 
 ## Files
 
