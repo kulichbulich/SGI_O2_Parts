@@ -5,7 +5,7 @@ Plastic parts of the SGI O2 ("moose") case: the original 3D scan (`Original/`) a
 ## Mini Rpi O2 – 0.4-scale case for the Raspberry Pi 5
 
 A 3D-printable 0.4-scale version of the case that houses a Raspberry Pi 5.
-STEP files, a parametric back plate (FreeCAD and SolidCraft), renders and photos of the print are in [`Mini_Rpi_O2/`](Mini_Rpi_O2/).
+STEP files, a parametric back plate and Raspberry Pi 5 holder (FreeCAD and SolidCraft), renders and photos of the print are in [`Mini_Rpi_O2/`](Mini_Rpi_O2/).
 
 | | | | |
 |:-:|:-:|:-:|:-:|
