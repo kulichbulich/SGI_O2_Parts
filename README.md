@@ -2,6 +2,16 @@
 
 Plastic parts of the SGI O2 ("moose") case: the original 3D scan (`Original/`) and the smoothed version (`Smooth/`).
 
+## CPU R5000 module holder
+
+A 3D-printable replacement for the plastic frame that holds the R5000 CPU module in the SGI O2 (original part 050-0147-001).
+It prints as two parts that snap together.
+The parametric SolidCraft project, print-ready STEP files and photos are in [`CPU_Holder_R5000/`](CPU_Holder_R5000/).
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| <a href="CPU_Holder_R5000/"><img src="CPU_Holder_R5000/images/preview_original.JPEG" width="210" alt="Original CPU holder, broken"></a><br>Original, broken | <a href="CPU_Holder_R5000/"><img src="CPU_Holder_R5000/images/preview_solidcraft.jpeg" width="210" alt="CPU holder model in SolidCraft"></a><br>Model in SolidCraft | <a href="CPU_Holder_R5000/"><img src="CPU_Holder_R5000/images/preview1.jpg" width="210" alt="Printed CPU holder parts"></a><br>Printed parts | <a href="CPU_Holder_R5000/"><img src="CPU_Holder_R5000/images/preview3.JPEG" width="210" alt="Printed CPU holder with the CPU module in the O2"></a><br>In the O2 with the CPU module |
+
 ## Mini Rpi O2 – 0.4-scale case for the Raspberry Pi 5
 
 A 3D-printable 0.4-scale version of the case that houses a Raspberry Pi 5.
