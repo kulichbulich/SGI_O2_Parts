@@ -20,9 +20,9 @@ All files are in [`solidcraft/`](solidcraft/). Units are millimetres.
 
 | File | Content |
 | --- | --- |
-| `CPU_R5000_Holder_v17.sc` | Parametric SolidCraft project with both parts: 127 named parameters, 72 fully constrained sketches |
-| `CPU_R5000_Holder_v17_top_print.step` | Top part in print orientation: 138.0 × 72.5 × 19.0 mm, 7 364 mm³ (about 9.5 g of PETG) |
-| `CPU_R5000_Holder_v17_bottom_print.step` | Bottom part in print orientation (upside down): 153.2 × 71.0 × 19.4 mm, 10 455 mm³ (about 13.5 g of PETG) |
+| `CPU_R5000_Holder_v18.sc` | Parametric SolidCraft project with both parts: 127 named parameters, 72 fully constrained sketches |
+| `CPU_R5000_Holder_v18_top_print.step` | Top part in print orientation: 138.0 × 72.5 × 19.0 mm, 7 364 mm³ (about 9.5 g of PETG) |
+| `CPU_R5000_Holder_v18_bottom_print.step` | Bottom part in print orientation (upside down): 154.2 × 71.0 × 19.4 mm, 10 526 mm³ (about 13.6 g of PETG) |
 
 ## Design
 
@@ -44,13 +44,14 @@ How the module fits:
 
 How the holder mounts in the O2:
 
-- It uses the two original screw positions, 136.4 mm apart, and two locating pins of 3.2 × 6 mm.
+- It uses the two original screw positions and two locating pins of 3.2 × 6 mm.
+- The screw holes are 137.43 mm apart. In v18 the round boss, with its screw hole and pin, sits 1 mm further from the frame than in v17 (136.4 mm).
 - The screw holes are Ø 4 mm over a length of 3 mm.
 - Above each hole there is a Ø 7 mm channel for the screw head, with a Ø 7.8 mm counterbore.
 - The height from the face of the screw bosses to the top of the crossbar is 33 mm.
 
 The frame walls are 1 mm thicker on the outside than on the original, so they are at least 2 mm thick.
-The board position and the hole positions are the same as on the original.
+The board position and the square-end screw hole are the same as on the original.
 
 ## Printing
 
@@ -67,7 +68,7 @@ The STEP files are already in print orientation.
 
 ## Editing in SolidCraft
 
-Open `CPU_R5000_Holder_v17.sc` in SolidCraft and change values in the parameter table; both parts rebuild.
+Open `CPU_R5000_Holder_v18.sc` in SolidCraft and change values in the parameter table; both parts rebuild.
 The parameter comments are in Czech.
 The most useful parameters:
 
@@ -82,7 +83,7 @@ The most useful parameters:
 | `HOLE_D` | 4 | Screw hole diameter |
 | `SCREW_GRIP` | 3 | Length of the screw hole below the head seat |
 | `ACCESS_D`, `CBORE_D` | 7, 7.8 | Screw head channel and counterbore diameter |
-| `HOLE_PITCH` | 136.4 | Distance between the two screw holes |
+| `HOLE_PITCH` | 137.43 | Distance between the two screw holes |
 | `TOTAL_H` | 33 | Height from the boss faces to the top of the crossbar |
 | `LAYER_H` | 0.2 | Print layer height, used for the bridging layers under the screw heads |
 
